@@ -1,0 +1,15 @@
+law-student（日本法版） / law-student-jp
+Copyright 2026 Mornyep
+
+本项目改编自 Anthropic 的 law-student 插件（version 1.0.2）：
+https://github.com/anthropics/claude-for-legal/tree/main/law-student
+Copyright Anthropic, PBC. 以 Apache License 2.0 授权。
+
+改动说明（Apache-2.0 第 4(b) 条）：本仓库的所有文件都经过修改。
+原插件面向美国法学院；本版把全部技能、档案模板和说明改写为
+简体中文，并把内容改为日本法和日本的学习环境（法的三段論法、
+日本判例的引用格式、行政書士・予備試験・司法試験・法学検定・
+ビジネス実務法務検定、e-Gov 法令検索等官方来源的核对规则）。
+删除了原插件的空 hooks 配置，新增了 marketplace.json。
+
+本项目与 Anthropic 没有隶属或背书关系。

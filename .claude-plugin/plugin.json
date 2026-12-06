@@ -1,0 +1,12 @@
+{
+  "name": "law-student",
+  "version": "1.2.0",
+  "description": "日本法学习助手（由 Anthropic law-student 改编）：苏格拉底式追问、判例整理、按法的三段論法批改答案、大纲骨架、背诵卡片、过去问分析、行政書士・予備試験・司法試験・法学検定・ビジネス実務法務検定的刷题和复习计划，兼顾国际人权法和国际法——不替你写。",
+  "author": {
+    "name": "Mornyep",
+    "url": "https://github.com/Mornyep"
+  },
+  "homepage": "https://github.com/Mornyep/law-student-jp",
+  "repository": "https://github.com/Mornyep/law-student-jp",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "Google Drive": {
+      "type": "http",
+      "url": "https://drivemcp.googleapis.com/mcp/v1",
+      "title": "Google Drive",
+      "description": "读取保存在 Google Drive 里的笔记、过去问和レポート草稿。"
+    }
+  },
+  "recommendedCategories": [
+    "documents"
+  ]
+}
